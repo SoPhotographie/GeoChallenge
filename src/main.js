@@ -1,4 +1,5 @@
 import "@arcgis/core/assets/esri/themes/light/main.css";
+
 import "./style.css";
 
 import esriConfig from "@arcgis/core/config.js";
