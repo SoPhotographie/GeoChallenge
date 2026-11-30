@@ -4,7 +4,7 @@
 export const config = {
   // Facultatif pour un fond de carte ArcGIS premium / quotas maîtrisés.
   // Créez une API key dans ArcGIS Developers et définissez VITE_ARCGIS_API_KEY
-  apiKey: import.meta.env.VITE_ARCGIS_API_KEY || "",
+  //apiKey: import.meta.env.VITE_ARCGIS_API_KEY || "",
 
   // URL publique ou accessible à l'utilisateur de la couche des villes.
   // Champs attendus : nom (ou NAME), population (ou POPULATION), longitude/latitude
