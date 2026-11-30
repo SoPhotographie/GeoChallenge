@@ -9,16 +9,16 @@ export const config = {
   // URL publique ou accessible à l'utilisateur de la couche des villes.
   // Champs attendus : nom (ou NAME), population (ou POPULATION), longitude/latitude
   // OU géométrie ponctuelle. Ajustez les noms de champs ci-dessous.
-  citiesLayerUrl: "",
-  cityNameField: "nom",
+  citiesLayerUrl: "https://services.arcgis.com/d3voDfTFbHOCRwVR/arcgis/rest/services/Admin_Express_France_et_DOM_2026/FeatureServer/2",
+  cityNameField: "nom_officiel",
   cityPopulationField: "population",
   minimumPopulation: 20000,
 
   // Couche polygonale des départements, y compris les territoires ultramarins
   // si votre source les contient.
-  departmentsLayerUrl: "",
-  departmentNameField: "nom",
-  departmentCodeField: "code",
+  departmentsLayerUrl: "https://services.arcgis.com/d3voDfTFbHOCRwVR/arcgis/rest/services/Admin_Express_France_et_DOM_2026/FeatureServer/6",
+  departmentNameField: "nom_officiel",
+  departmentCodeField: "code_insee",
 
   // WKID utilisé pour les calculs planaires de distance des polygones.
   // Lambert-93 convient à la métropole ; pour les DOM-TOM, préférez des
