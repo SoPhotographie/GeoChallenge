@@ -29,16 +29,16 @@ const ui = {
 const markerLayer = new GraphicsLayer({ title: "Vos propositions" });
 const answerLayer = new GraphicsLayer({ title: "Réponse" });
 const map = new Map({
-  basemap: "arcgis/topo-vector",
-  layers: [markerLayer, answerLayer]
+  basemap: "arcgis/topo-vector"
+  //layers: [markerLayer, answerLayer]
 });
 const view = new MapView({
-  container: "viewDiv",
+  container: "viewDiv"
   map,
-  center: [2.4, 46.7],
-  zoom: 5,
-  constraints: { minZoom: 3 },
-  popup: { dockEnabled: true, dockOptions: { position: "bottom-right", breakpoint: false } }
+  //center: [2.4, 46.7],
+  //zoom: 5,
+  //constraints: { minZoom: 3 },
+  //popup: { dockEnabled: true, dockOptions: { position: "bottom-right", breakpoint: false } }
 });
 
 let cities = [];
