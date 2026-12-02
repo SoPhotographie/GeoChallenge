@@ -29,7 +29,7 @@ const ui = {
 const markerLayer = new GraphicsLayer({ title: "Vos propositions" });
 const answerLayer = new GraphicsLayer({ title: "Réponse" });
 const map = new Map({
-  basemap: "arcgis/topographic",
+  basemap: "arcgis/topo-vector",
   layers: [markerLayer, answerLayer]
 });
 const view = new MapView({
