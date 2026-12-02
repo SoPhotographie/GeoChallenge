@@ -34,7 +34,7 @@ const map = new Map({
 });
 const view = new MapView({
   container: "viewDiv"
-  map,
+  map
   //center: [2.4, 46.7],
   //zoom: 5,
   //constraints: { minZoom: 3 },
