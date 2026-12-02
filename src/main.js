@@ -9,6 +9,7 @@ import FeatureLayer from "@arcgis/core/layers/FeatureLayer.js";
 import GraphicsLayer from "@arcgis/core/layers/GraphicsLayer.js";
 import Graphic from "@arcgis/core/Graphic.js";
 import Point from "@arcgis/core/geometry/Point.js";
+import Polyline from "@arcgis/core/geometry/Polyline.js";
 import * as geometryEngine from "@arcgis/core/geometry/geometryEngine.js";
 import * as projection from "@arcgis/core/geometry/projection.js";
 import { config } from "./config.js";
@@ -90,10 +91,19 @@ function cityFromFeature(f) {
   const name = attr(f, config.cityNameField, ["name", "nom_com", "libelle", "commune"]);
   const population = Number(attr(f, config.cityPopulationField, ["population", "pop", "population_totale"]));
   const g = f.geometry;
+
   if (!name || !g) return null;
-  let point = g.type === "point" ? g : g.centroid;
+
+  const point = g.type === "point" ? g : geometryEngine.centroid(g);
+
   if (!point) return null;
-  return { name: String(name), population, point: point.clone().spatialReference.wkid === 4326 ? point.clone() : point.clone(), geometry: point };
+
+  return {
+    name: String(name),
+    population,
+    point: point.clone(),
+    geometry: point
+  };
 }
 
 function departmentFromFeature(f) {
